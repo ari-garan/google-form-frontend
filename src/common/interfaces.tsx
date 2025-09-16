@@ -61,3 +61,13 @@ export interface PopupProps {
   data?: string;
   onClick?: () => void;
 }
+
+export interface LogInputFieldProps {
+  label: string;
+  name: string;
+  type: string;
+  touched: any;
+  errors: any;
+  status?: any;
+  placeholder:string;
+}
