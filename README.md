@@ -55,7 +55,7 @@ google-form-frontend/
 
 ### 1️⃣ Clone the repository
 ```bash
-git clone https://github.com/your-username/google-form-frontend.git
+git clone https://github.com/ari-garan/google-form-frontend
 cd google-form-frontend
 ```
 
